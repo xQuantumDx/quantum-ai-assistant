@@ -2,7 +2,7 @@
 
 A quantum-inspired AI assistant built with **Next.js 15**, **TypeScript**, **Tailwind CSS**, and the **App Router**. This project serves as a modern, scalable foundation for building AI-powered applications with a quantum computing aesthetic.
 
-![Quantum Finance AI Dashboard](https://capsule-render.vercel.app/api?type=rect&height=280&color=0:0F172A,30:3B82F6,70:06B6D4,100:8B5CF6&text=Quantum%20AI%20Assistant&fontColor=ffffff&fontSize=55&animation=fadeIn&desc=AI-Powered%20Financial%20Intelligence&descAlignY=68)
+![Quantum Finance AI Dashboard]([https://capsule-render.vercel.app/api?type=rect&height=280&color=0:0F172A,30:3B82F6,70:06B6D4,100:8B5CF6&text=Quantum%20AI%20Assistant&fontColor=ffffff&fontSize=55&animation=fadeIn&desc=AI-Powered%20Financial%20Intelligence&descAlignY=68](https://capsule-render.vercel.app/api?type=cylinder&height=300&color=gradient&section=header&reversal=false&text=Quantum+AI+Assistant&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60))
 
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
